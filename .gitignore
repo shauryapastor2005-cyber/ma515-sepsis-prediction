@@ -1,0 +1,9 @@
+# macOS / Jupyter junk
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+
+# Data is downloaded by the notebook (see data/README.md), never committed
+data/*.zip
+data/training*/
+*.parquet
